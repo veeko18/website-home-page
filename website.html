@@ -1,0 +1,171 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Web Design Course</title>
+    <style>
+        body {
+          margin: 0;
+          font-family: Arial, sans-serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background: #0a0a0a;
+        }
+        .logo {
+            color: orange;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        .menu a:hover {
+            color: orange;
+        }
+
+        .search input {
+            padding: 6px;
+        }
+
+        .search button {
+            padding: 6px 10px;
+            background: orange;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .hero {
+            height: 90vh;
+            background: url("img/tree.png") center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            color: white;
+            padding: 0 60px;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .hero-content {
+            max-width: 500px;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+        }
+
+        .hero-content span {
+            color: orange;
+        }
+
+        .join-btn {
+            padding: 12px 25px;
+            background: orange;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 20px;
+            border-radius: 15px;
+        }
+
+        .login-box {
+            width: 280px;
+            background: rgba(0,0,0,0.75);
+            padding: 25px;
+            border-radius: 16px;
+        }
+
+        .login-box h2 {
+            background: white;;
+            color: orange;
+            text-align: center;
+            padding: 10px;
+            border-radius: 10px;
+            margin-top: 0;
+        }
+
+        .login-box input {
+            width: 90%;
+            padding: 10px;
+            margin: 12px 0;
+            border: none;
+            outline: none;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 10px;
+            background: orange;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 10px;
+        }
+
+        .singup-text, .login-with {
+            color: white;
+            text-align: center; 
+            font-size: 14px;
+        }
+
+        .signup-text a {
+            color: orange;
+            text-decoration: none;
+        }
+
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="logo">PraRoz</div>
+      <div class="menu">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Service</a>
+        <a href="#">Design</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="search">
+        <input type="text" placeholder="Type to Search">
+        <button>Search</button>
+      </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Web Design & <br><span>Development</span> Course</h1>
+            <p>
+                Web Design is a specialisation of the design stream.
+                They also use HTML, CSS, and JavaScript to create
+                visually appealing and user-friendly websites. Web 
+                designers focus on the aesthetics and layout of a 
+                website, ensuring that it is visually appealing and 
+                easy to navigate. They work closely with web developers.
+            </p>
+            <button class="join-btn">JOIN US</button>
+        </div>
+
+        <div class="login-box">
+            <h2>Login Here</h2>
+
+            <form>
+                <input type="email" placeholder="Enter Email Here" required>
+                <input type="password" placeholder="Enter Password Here" required>
+                <button type="submit" class="login-btn">Login</button>
+            </form>
+
+            <p class="signup-text">Don't have an account?<br>
+            <a href="#">Sign up</a> here</p>
+
+            <p class="login-with">Log in with</p>
+        </div>
+    </section>
+  </body>
+</html>
